@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" translate="no">
+<html lang="en" translate="no" data-content-page="latest-articles">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -20,19 +20,13 @@
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="site.css?v=20261220-1" />
+    <link rel="stylesheet" href="site.css?v=20261229-5" />
   </head>
   <body
     data-title-zh="最新文章 | 易经与文明"
     data-title-en="Latest Articles | Journal of I Ching and Civilization"
   >
     <header class="site-header">
-      <div class="topline">
-        <div class="container">
-          <span class="lang-zh">同行評審學術期刊 · 易学研究、經典互證與文明比較</span>
-          <span class="lang-en">Peer-reviewed journal · I Ching studies, classical comparison, and civilizational dialogue</span>
-        </div>
-      </div>
       <div class="container nav-wrap">
         <a class="brand" href="index.html" aria-label="Journal Home">
           <span class="brand-mark" aria-hidden="true"><span></span><span class="broken"></span><span></span></span>
@@ -73,33 +67,130 @@
               <div class="section-tag"><span class="lang-zh">Volume 1</span><span class="lang-en">Volume 1</span></div>
               <h2 class="section-title"><span class="lang-zh">2026年第一卷</span><span class="lang-en">Volume 1 (2026)</span></h2>
             </div>
-            <p class="section-copy">
-              <span class="lang-zh">本栏持续发布《易经与文明》2026年第一卷最新刊发文章，提供题名、作者、摘要与正式访问入口。</span>
-              <span class="lang-en">This section presents the latest published articles in Volume 1 (2026) of the Journal of I Ching and Civilization, with titles, authors, abstracts, and formal access links.</span>
-            </p>
+            <div class="article-status" data-article-status aria-live="polite">
+              <span class="lang-zh">正在加载最新文章……</span>
+              <span class="lang-en">Loading latest articles...</span>
+            </div>
           </div>
-
-          <div class="article-status" data-article-status aria-live="polite">
-            <span class="lang-zh">正在加载最新文章……</span>
-            <span class="lang-en">Loading latest articles...</span>
-          </div>
-          <div
-            class="article-grid js-article-grid"
-            data-excluded-slugs="sun-and-yi tai-and-pi kan-and-li-hexagrams kun-hexagram"
-          ></div>
+          <div class="article-grid js-article-grid"></div>
         </div>
       </section>
     </main>
 
+    <template id="foreword-inaugural-editorial-en" data-title="Founding Statement">
+      <p>The <i>Zhouyi</i> (周易) declares, “One yin and one yang constitute the Dao,” and further states,
+        “The ceaseless generation and regeneration of life is what is meant by Change.” Within the
+        Chinese intellectual tradition, the <i>Zhouyi</i> is not merely a classical text that elucidates
+        the transformations of Heaven and Earth and the alternation of yin and yang; it is also an
+        intellectual resource for understanding nature, human existence, society, and institutional
+        order. Its conception of the Way of Heaven, its understanding of change, and its holistic mode
+        of thought have profoundly influenced philosophical, political, ethical, and cultural practices
+        throughout Chinese history, continually giving rise to new interpretations in different
+        historical periods.</p>
+      <p>Yet the vitality of a classical text lies not merely in preserving its original meanings, but
+        also in its capacity to engage continuously with the problems of human existence. Today, the
+        world is undergoing profound social transformations and civilizational change. Individual
+        destinies, family relationships, political order, legal institutions, and interactions among
+        different civilizations all face new challenges. Against this historical background, reassessing
+        the intellectual significance of the <i>Zhouyi</i> and exploring the relationship between
+        traditional Chinese thought and world civilizations are matters of considerable academic
+        importance.</p>
+      <p>The <i>Journal of I Ching and Civilization</i> was founded in response to these intellectual
+        concerns.</p>
+      <p>The journal takes the <i>Zhouyi</i> and the study of civilization as its central focus. It
+        seeks to establish connections between classical interpretation and contemporary issues, while
+        fostering dialogue between the Chinese intellectual tradition and world civilizations. Our
+        understanding of civilization encompasses not only ideas, ethics, and spiritual life, but also
+        family structures, social relations, political order, legal institutions, and the exchanges and
+        mutual influences among different cultural traditions. Accordingly, the journal does not confine
+        the study of the <i>Zhouyi</i> to textual philology, the interpretation of hexagrams and line
+        statements, or divinatory techniques. Rather, it seeks to investigate how its ideas inform
+        individual life, social organization, and the formation of institutions, and how they may be
+        understood more fully through cross-cultural and comparative inquiry.</p>
+      <p>Of particular concern to the journal is the relationship between the <i>Zhouyi</i>'s conception
+        of the Way of Heaven and the development of human institutional civilization. The relationship
+        between Heaven and humanity, natural order and social order, moral principles and legal
+        institutions has long been a central concern of traditional Chinese thought. How might we draw
+        upon the intellectual world of the <i>Zhouyi</i> to understand the normative foundations of
+        human society, while bringing its ideas into comparative dialogue with natural law,
+        constitutionalism, and the rule-of-law tradition in Western legal thought? These are questions
+        that merit sustained scholarly investigation. Through rigorous classical scholarship and
+        intercivilizational dialogue, we hope to advance substantive discussion of these issues, rather
+        than simply interpreting one intellectual tradition through the framework of another.</p>
+      <p>The themes selected for this inaugural issue reflect these scholarly concerns.</p>
+      <p>The section on the philosophy of human existence begins with the questions of knowing and
+        changing one's destiny. It examines the differences between traditional Chinese systems of fate
+        interpretation and the <i>Zhouyi</i>'s approach to symbolic representation and its underlying
+        philosophical orientation, addressing the important question of individual destiny and human
+        agency in traditional thought. The section on family civilization focuses on the principles of
+        Tai and Pi in the <i>Zhouyi</i> and its understanding of marriage and family. It explores the
+        relationship between yin and yang, gender ethics, and the contemporary challenges facing young
+        people in their relationships and decisions concerning marriage, seeking to establish meaningful
+        connections between classical thought and contemporary family issues.</p>
+      <p>The section on institutional civilization extends the discussion into the domains of politics
+        and law. Reflections on political Confucianism and an examination of the conception of rights in
+        the Kun hexagram of the <i>Zhouyi</i> approach questions of power, rights, and their normative
+        foundations from two complementary perspectives: modern political institutions and classical
+        Chinese thought. The section on the origins of civilization, through the Shang and Zhou
+        narratives associated with the Kan and Li hexagrams, investigates the connections between
+        classical texts and early Chinese history, demonstrating the possibilities of integrating
+        textual interpretation with historical evidence.</p>
+      <p>The section on intercivilizational exchange presents correspondence between Gottfried Wilhelm
+        Leibniz and Joachim Bouvet (Bai Jin). These documents not only record an intellectual exchange
+        between two major thinkers, but also provide valuable historical evidence for examining the
+        transmission, reception, and interpretation of the <i>Zhouyi</i> in European intellectual
+        circles. They remind us that exchanges between Chinese and European thought did not begin in the
+        contemporary era, but have deep historical roots. The inaugural issue concludes with a classic
+        study by Edward S. Corwin on the higher-law background of the United States Constitution,
+        thereby extending the journal's scope to the Western legal tradition, particularly the normative
+        foundations underlying constitutional government and their intellectual origins.</p>
+      <p>From human existence and family life to politics and law; from the history of the Shang and
+        Zhou dynasties to the intellectual exchange between Leibniz and Bouvet; and from there to the
+        tradition of higher law in American constitutionalism, the contributions in this inaugural issue
+        differ in their subjects and methodologies, yet converge upon a common question: How do human
+        beings understand the world in which they live, and how can a coherent and legitimate order be
+        established among nature, morality, society, and institutions?</p>
+      <p>We recognize that the study of civilization is an undertaking requiring sustained scholarly
+        accumulation. The <i>Zhouyi</i> itself embodies rich and complex layers of thought. Its study
+        therefore requires respect for the classical text and its historical context, together with an
+        open intellectual outlook and rigorous methods of argumentation. This is especially true of
+        cross-civilizational comparison: different traditions should neither be simplistically equated
+        nor rendered beyond mutual understanding by their cultural differences. Meaningful scholarly
+        dialogue can emerge only through a thorough understanding of the respective historical contexts
+        and intellectual traditions.</p>
+      <p>Accordingly, the <i>Journal of I Ching and Civilization</i> aspires to serve as an open and
+        intellectually rigorous academic forum. We welcome contributions from scholars in philosophy,
+        history, literature, religious studies, psychology, law, political science, and other related
+        disciplines, inviting them to explore the deeper connections between the <i>Zhouyi</i>, Chinese
+        intellectual traditions, world philosophy, social institutions, and the development of human
+        civilization. We respect diverse scholarly positions and methodological approaches, place
+        particular emphasis on documentary evidence, historical facts, and logical argumentation, and
+        encourage original interdisciplinary research.</p>
+      <p>The establishment of an academic journal represents a long-term scholarly commitment. We hope
+        that this journal will remain rooted in the Chinese classics while engaging with the wider
+        world; revisit history while responding to contemporary realities; and value the transmission of
+        intellectual traditions while addressing the future of human institutional civilization. We
+        believe that a classical text possessing genuine intellectual vitality does not lose its
+        significance with the passage of time, and that meaningful dialogue among civilizations must go
+        beyond the presentation of cultural symbols to engage with fundamental questions of thought,
+        ethics, and institutions.</p>
+      <p>On the occasion of the journal's inaugural publication, we look forward to joining colleagues
+        in the academic community, both in China and internationally, in pursuing sustained and
+        substantive research and dialogue across the boundaries between classical texts and contemporary
+        realities, China and the world, and tradition and modernity.</p>
+      <p><strong>Editorial Board</strong><br><i>Journal of I Ching and Civilization</i></p>
+      <p>December 2026</p>
+    </template>
+
     <footer class="footer">
       <div class="container">
         <p class="footer-line">
-          <span class="lang-zh">© 2026 易经文明研究院</span>
-          <span class="lang-en">© 2026 I Ching Civilization Institute Limited</span>
+          <span class="lang-zh">© 2027 易经文明研究院</span>
+          <span class="lang-en">© 2027 I Ching Civilization Institute</span>
         </p>
       </div>
     </footer>
 
-    <script src="site.js?v=20261104-1"></script>
+    <script type="module" src="site.js?v=20261229-5"></script>
   </body>
 </html>
