@@ -12,7 +12,13 @@
 - `wrangler.jsonc`
   Cloudflare 部署配置
 - `latest-articles.html`
-  改成从 `/api/articles` 动态读取文章列表
+  按印刷目录展示创刊词、目录及 12 篇正文，过刊页仍保留未归档状态。
+
+## 2026 年第一卷
+
+中英文页面共用 `articles.json` 和 `papers/` 下的原版 PDF。创刊词英文全文在 `latest-articles.html` 中，六则双语内容简介在 `site.js` 中。目录使用 `print` 中的印刷题名和署名，卡片保留论文原题和署名。
+
+网页读取 `/api/articles?edition=print`，顺序以 `articles.json` 为准。静态托管或接口不可用时，网页直接读取同一份 JSON。更新卷内文章时，请同步发布 JSON、页面、脚本、样式和所引用的 PDF，并重新构建 Worker。常规 `/api/articles` 仍支持 KV 读写，修改 KV 不会改动已排定的印刷版。
 
 ## 你要做的 Cloudflare 配置
 
@@ -62,7 +68,7 @@ wrangler dev
 
 - 首页和其他静态页面会继续显示
 - `latest-articles.html` 会请求 `/api/articles`
-- 如果 KV 里还没有数据，会显示“暂未发布正式文章”
+- 即使 KV 为空，最新文章也会显示完整创刊号
 
 ### 5. 部署到 Cloudflare
 
